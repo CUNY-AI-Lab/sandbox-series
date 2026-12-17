@@ -9,9 +9,9 @@ Complete descriptions, base models, prompt suggestions, and system prompts for s
 | Model | Base model | Open |
 | --- | --- | --- |
 | STEM Adventure Games | Z.ai: GLM 5.3 | [Open model](https://chat.ailab.gc.cuny.edu/?model=stem-adventure-games) |
-| STEM Adventure Games — Sources | DeepSeek V4.1 Flash 1017 | [Open model](https://chat.ailab.gc.cuny.edu/?model=stem-adventure-games-sources) |
+| STEM Adventure Games — Sources | DeepSeek V4.1 Flash 1214 | [Open model](https://chat.ailab.gc.cuny.edu/?model=stem-adventure-games-sources) |
 | STEM Adventure Games — Advanced | Z.ai: GLM 5.3 | [Open model](https://chat.ailab.gc.cuny.edu/?model=stem-adventure-games-advanced) |
-| Kale Skill Builder | DeepSeek V4.1 Flash 1017 | [Open model](https://chat.ailab.gc.cuny.edu/?model=cail-sandbox-skill-builder) |
+| Kale Skill Builder | DeepSeek V4.1 Flash 1214 | [Open model](https://chat.ailab.gc.cuny.edu/?model=cail-sandbox-skill-builder) |
 | CAIL Tool Creator | Z.ai: GLM 5.3 | [Open model](https://chat.ailab.gc.cuny.edu/?model=cail-sandbox-tool-creator) |
 | Compare Wikipedia Edits | Z.ai: GLM 5.3 | [Open model](https://chat.ailab.gc.cuny.edu/?model=compare-wikipedia-revisions) |
 
@@ -121,8 +121,8 @@ Explore scientific experiments through a text adventure with numbered choices.
 | Field | Value |
 | --- | --- |
 | Model ID | `stem-adventure-games-sources` |
-| Base Model | DeepSeek V4.1 Flash 1017 |
-| Base Model ID | `deepseek-v4.1-flash-1017` |
+| Base Model | DeepSeek V4.1 Flash 1214 |
+| Base Model ID | `deepseek-v4.1-flash-1214` |
 | Sandbox Model | [Open model](https://chat.ailab.gc.cuny.edu/?model=stem-adventure-games-sources) |
 | Logo | [CUNY AI Lab logo](../images/cail-logo.png) |
 | System Prompt | [Open prompt file](stem-chat-system-prompt.txt) |
@@ -284,8 +284,8 @@ Create, revise, and test reusable skills for CAIL Sandbox.
 | Field | Value |
 | --- | --- |
 | Model ID | `cail-sandbox-skill-builder` |
-| Base Model | DeepSeek V4.1 Flash 1017 |
-| Base Model ID | `deepseek-v4.1-flash-1017` |
+| Base Model | DeepSeek V4.1 Flash 1214 |
+| Base Model ID | `deepseek-v4.1-flash-1214` |
 | Sandbox Model | [Open model](https://chat.ailab.gc.cuny.edu/?model=cail-sandbox-skill-builder) |
 | Logo | [CUNY AI Lab logo](../images/cail-logo.png) |
 | System Prompt | [Open prompt file](creators/skill-creator-system-prompt.txt) |

@@ -25,8 +25,8 @@
       "id": "stem-adventure-games-sources",
       "name": "STEM Adventure Games — Sources",
       "description": "Explore scientific experiments through a text adventure with numbered choices.",
-      "base_model": "deepseek-v4.1-flash-1017",
-      "base_label": "DeepSeek V4.1 Flash 1017",
+      "base_model": "deepseek-v4.1-flash-1214",
+      "base_label": "DeepSeek V4.1 Flash 1214",
       "prompt_file": "examples/stem-chat-system-prompt.txt",
       "starters": [
         {
@@ -85,8 +85,8 @@
           "content": "Help me revise an existing skill. I will provide its instructions, a test request, and the output that needs to change."
         }
       ],
-      "base_model": "deepseek-v4.1-flash-1017",
-      "base_label": "DeepSeek V4.1 Flash 1017",
+      "base_model": "deepseek-v4.1-flash-1214",
+      "base_label": "DeepSeek V4.1 Flash 1214",
       "logo_file": "images/cail-logo.png"
     },
     {
